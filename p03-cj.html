@@ -302,7 +302,7 @@ button:focus-visible,.shots:focus-visible{outline:2px solid var(--violet);outlin
             <div><span class="k">기간</span><span class="v mono" style="font-size:12.5px">2023.01 — 2023.07</span></div>
             <div><span class="k">역할</span><span class="v">서비스기획 단독 담당<br>프론트 전체 · 백오피스 커스텀<span class="mono" style="font-size:9.5px;letter-spacing:.06em;color:var(--violet);border:1px solid rgba(100,73,224,.35);padding:2px 8px;border-radius:5px;margin-left:8px;white-space:nowrap">단독 기획</span></span></div>
             <div><span class="k">기반</span><span class="v">퍼스트몰 솔루션 커스터마이징</span></div>
-            <div><span class="k">서비스</span><span class="v"><a href="https://www.cjfreshmarket.com/" target="_blank" rel="noopener" class="mono" style="font-size:12.5px;color:var(--violet);border-bottom:1px solid rgba(100,73,224,.35)">cjfreshmarket.com ↗</a><br><span style="font-size:12px;color:var(--muted)">현재 운영 중 · 회원 전용이라 로그인 화면까지 공개</span></span></div>
+            <div><span class="k">서비스 상태</span><span class="v">서비스 종료</span></div>
           </div>
         </div>
         <div class="scale">
@@ -315,7 +315,7 @@ button:focus-visible,.shots:focus-visible{outline:2px solid var(--violet);outlin
             <div class="drow"><span style="font-size:12.5px;color:var(--sub);font-weight:300">입점사</span><span class="mono" style="font-size:14px">111개</span></div>
             <div class="drow"><span style="font-size:12.5px;color:var(--sub);font-weight:300">상품</span><span class="mono" style="font-size:14px">약 2만 개</span></div>
           </div>
-          <p style="margin-top:14px;font-size:11.5px;line-height:1.7;color:var(--muted);font-weight:300">지금 운영 중인 서비스의 규모를 참고로 적은 값이며, 제 성과 수치가 아닙니다.</p>
+          <p style="margin-top:14px;font-size:11.5px;line-height:1.7;color:var(--muted);font-weight:300">운영 당시 서비스 규모를 보여주는 참고 수치이며, 개인 성과는 아닙니다.</p>
         </div>
       </div>
     </div>
@@ -339,9 +339,9 @@ button:focus-visible,.shots:focus-visible{outline:2px solid var(--violet);outlin
   <div class="shead">
     <div class="rv" style="min-width:0">
       <div class="label">01 — why</div>
-      <h2 class="h2">솔루션의 기본 거래 구조로는<br><span style="color:var(--violet)">담기지 않는 주문</span>이 있었습니다.</h2>
+      <h2 class="h2">한 주문을 여러 배송지로 보내고,<br><span style="color:var(--violet)">입금 전에 출고할 수 있어야 했습니다.</span></h2>
     </div>
-    <p class="lead rv" style="margin:0">기존 회원 전용몰을 퍼스트몰 기반으로 재구축하는 프로젝트였습니다. 이 폐쇄몰의 거래는 하나의 주문이 여러 배송지로 나뉘고, 결제보다 출고가 먼저 일어나는 형태를 포함하고 있었습니다.</p>
+    <p class="lead rv" style="margin:0">기존 회원 전용몰을 퍼스트몰 기반으로 재구축하는 프로젝트였습니다. 한 주문을 여러 곳으로 보내는 경우에는 배송지마다 출고와 반품을 따로 처리해야 했습니다. 후불 거래는 기본 쇼핑몰과 달리 입금 확인을 기다리지 않고 먼저 출고할 수 있어야 했습니다.</p>
   </div>
 
   <div class="grid" style="margin-top:40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))">
@@ -364,7 +364,7 @@ button:focus-visible,.shots:focus-visible{outline:2px solid var(--violet);outlin
   <div class="shead">
     <div class="rv" style="min-width:0">
       <div class="label">02 — what</div>
-      <h2 class="h2">요구사항을 <span style="color:var(--violet)">세 가지 기준</span>으로<br>나누고 기획을 맡았습니다.</h2>
+      <h2 class="h2">기본 기능은 그대로 쓰고,<br><span style="color:var(--violet)">거래에 필요한 부분만 새로 설계했습니다.</span></h2>
     </div>
     <p class="lead rv" style="margin:0">솔루션의 강점은 그대로 쓰고, 꼭 필요한 부분만 개발하도록 범위를 정했습니다. 이 구분이 고객사 · 솔루션사 · 외부 개발사와 일정과 범위를 협의하는 기준이 되었습니다.</p>
   </div>
@@ -413,9 +413,9 @@ button:focus-visible,.shots:focus-visible{outline:2px solid var(--violet);outlin
   <div class="shead">
     <div class="rv" style="min-width:0">
       <div class="label">03 — how</div>
-      <h2 class="h2">주문 안에서 배송지를<br><span style="color:var(--violet)">독립된 처리 단위</span>로 만들었습니다.</h2>
+      <h2 class="h2">한 곳에서 반품해도<br><span style="color:var(--violet)">다른 배송지는 그대로 처리합니다.</span></h2>
     </div>
-    <p class="lead rv" style="margin:0">처리 단위를 먼저 정하고, 그 위에 반품 · 후불 · 정산 기준을 차례로 올렸습니다.</p>
+    <p class="lead rv" style="margin:0">결제는 주문 단위로 유지하고, 출고와 반품은 배송지 단위로 나눴습니다. 한 곳에서만 반품하더라도 다른 배송지의 출고나 반품 상태에는 영향이 없도록 설계했습니다.</p>
   </div>
 
   <!-- 3.1 -->
@@ -507,7 +507,7 @@ button:focus-visible,.shots:focus-visible{outline:2px solid var(--violet);outlin
   <div class="shead">
     <div class="rv" style="min-width:0">
       <div class="label">04 — result</div>
-      <h2 class="h2" style="color:var(--paper)">배송지별 출고와 부분반품까지<br>처리하는 거래 흐름을 <span style="color:#a79ff0">오픈했습니다.</span></h2>
+      <h2 class="h2" style="color:var(--paper)">배송지가 여럿인 주문도 처리할 수 있는<br>폐쇄몰을 <span style="color:#a79ff0">일정 내에 열었습니다.</span></h2>
     </div>
     <p class="lead rv" style="margin:0">고객사 · 퍼스트몰 솔루션사 · 외부 개발사와 기능 범위와 처리 기준을 협의하고, 내부 개발자 · 디자이너와 공유했습니다. QA를 거쳐 일정 내에 오픈했습니다.</p>
   </div>
@@ -542,13 +542,12 @@ button:focus-visible,.shots:focus-visible{outline:2px solid var(--violet);outlin
   <div class="cap rv" style="margin-top:32px">화면설계서 · 백오피스</div>
   <div class="hint" id="shot-hint" style="margin-top:14px" hidden><b>1</b> / 4 · 옆으로 밀어서 보기</div><div class="shots rv" id="shots" style="margin-top:14px" tabindex="0" role="region" aria-label="화면설계서" data-hint="shot-hint"><div style="min-width:0"><a class="shot" href="images/output/cj-01-shipping.jpg" target="_blank" rel="noopener" aria-label="출고 처리 화면설계서 크게 보기"><img src="images/output/cj-01-shipping.jpg" alt="출고 처리 화면설계서"><span class="zoom mono">크게 보기 ↗</span></a><div style="margin-top:10px;font-size:12.5px;font-weight:500">출고 처리 화면설계서</div><div class="mono" style="margin-top:5px;font-size:10.5px;color:var(--muted)">back office · 배송지별 송장 입력</div></div><div style="min-width:0"><a class="shot" href="images/output/cj-02-return.jpg" target="_blank" rel="noopener" aria-label="부분반품 화면설계서 크게 보기"><img src="images/output/cj-02-return.jpg" alt="부분반품 화면설계서"><span class="zoom mono">크게 보기 ↗</span></a><div style="margin-top:10px;font-size:12.5px;font-weight:500">부분반품 화면설계서</div><div class="mono" style="margin-top:5px;font-size:10.5px;color:var(--muted)">back office · 반품할 배송 건 선택</div></div><div style="min-width:0"><a class="shot" href="images/output/cj-03-deferred.jpg" target="_blank" rel="noopener" aria-label="후불 결제확인 화면설계서 크게 보기"><img src="images/output/cj-03-deferred.jpg" alt="후불 결제확인 화면설계서"><span class="zoom mono">크게 보기 ↗</span></a><div style="margin-top:10px;font-size:12.5px;font-weight:500">후불 결제확인 화면설계서</div><div class="mono" style="margin-top:5px;font-size:10.5px;color:var(--muted)">back office · 목록에서 일괄 확인</div></div><div style="min-width:0"><a class="shot" href="images/output/cj-04-settlement.jpg" target="_blank" rel="noopener" aria-label="정산 · 지급 화면설계서 크게 보기"><img src="images/output/cj-04-settlement.jpg" alt="정산 · 지급 화면설계서"><span class="zoom mono">크게 보기 ↗</span></a><div style="margin-top:10px;font-size:12.5px;font-weight:500">정산 · 지급 화면설계서</div><div class="mono" style="margin-top:5px;font-size:10.5px;color:var(--muted)">back office · 지급 확정 / 확정 취소</div></div></div>
   
-<div class="cap rv" style="margin-top:56px">운영 중인 화면 · 참고</div><div class="rv" style="margin-top:14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;align-items:stretch">
-    <a class="shot live" href="images/output/cj-00-live-main.jpg" target="_blank" rel="noopener" aria-label="운영 중인 메인 화면 크게 보기"><img src="images/output/cj-00-live-main.jpg" alt="CJ프레시마켓 운영 중인 메인 화면"><span class="zoom mono">전체 보기 ↗</span></a>
+<div class="cap rv" style="margin-top:56px">운영 당시 화면 · 참고</div><div class="rv" style="margin-top:14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;align-items:stretch">
+    <a class="shot live" href="images/output/cj-00-live-main.jpg" target="_blank" rel="noopener" aria-label="운영 당시 메인 화면 크게 보기"><img src="images/output/cj-00-live-main.jpg" alt="CJ프레시마켓 운영 당시 메인 화면"><span class="zoom mono">전체 보기 ↗</span></a>
     <div class="card acc" style="display:flex;flex-direction:column;justify-content:space-between;gap:20px">
-      <div><div class="cap" style="color:var(--violet)">live service · 운영 중</div>
-        <div style="margin-top:12px;font-size:clamp(19px,2.2vw,26px);font-weight:600;letter-spacing:-.035em">지금도 운영 중인 서비스입니다</div>
-        <p style="margin-top:12px;font-size:15px;line-height:1.85;color:var(--violet-deep);font-weight:300">오픈 이후 계속 운영되고 있는 CJ프레시마켓의 현재 메인 화면입니다. 회원 전용 폐쇄몰이라 외부에서는 로그인 화면까지만 볼 수 있습니다.</p></div>
-      <a href="https://www.cjfreshmarket.com/" target="_blank" rel="noopener" class="mono" style="align-self:flex-start;font-size:12px;color:var(--violet);border-bottom:1px solid rgba(100,73,224,.35)">cjfreshmarket.com ↗</a>
+      <div><div class="cap" style="color:var(--violet)">archive · 서비스 종료</div>
+        <div style="margin-top:12px;font-size:clamp(19px,2.2vw,26px);font-weight:600;letter-spacing:-.035em">서비스 운영 당시 메인 화면</div>
+        <p style="margin-top:12px;font-size:15px;line-height:1.85;color:var(--violet-deep);font-weight:300">서비스는 종료되었습니다. 함께 실은 화면은 운영 당시 모습입니다.</p></div>
     </div>
   </div>
   </section>
