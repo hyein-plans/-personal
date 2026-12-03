@@ -103,6 +103,77 @@
     .mv { grid-column:1; max-width:270px; }
   }
 </style>
+  <style>
+    .signature-hero{background:#f7f5fc;color:#191624;border-bottom:1px solid #ded8ee;}
+    .signature-wrap{max-width:1200px;margin:auto;padding:clamp(37px,4.15vw,58px) 28px clamp(40px,4.25vw,60px);}
+    .signature-identity{display:flex;align-items:center;gap:6px 11px;flex-wrap:wrap;color:#544a65;}
+    .signature-name{margin:0;font-size:clamp(42px,4.4vw,60px);line-height:1.05;color:#191624;font-weight:650;letter-spacing:-.064em;}
+    .signature-role{font-size:16px;font-weight:500;line-height:1.2;}
+    .signature-rule{width:15px;height:1px;background:#8066dc;display:inline-block;align-self:center;}
+    .signature-statement{font-size:clamp(29px,3.2vw,44px);line-height:1.25;letter-spacing:-.052em;font-weight:600;margin:23px 0 0;word-break:keep-all;}
+    .signature-statement span{color:#543bc5;}
+    .signature-note{max-width:42em;color:#514861;font-size:17px;line-height:1.72;margin:14px 0 0;word-break:keep-all;}
+    .signature-career,.signature-connect{background:#fbfbfd;}
+    .signature-career-inner{max-width:1200px;margin:auto;padding:27px 28px 30px;display:grid;grid-template-columns:minmax(110px,.46fr) minmax(0,2fr);gap:16px 26px;align-items:center;}
+    .signature-index{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#625e7a;}
+    .signature-career h2,.signature-connect h2{margin:7px 0 0;line-height:1.18;letter-spacing:-.045em;font-weight:600;}
+    .signature-career h2{font-size:24px;}
+    .signature-career-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;}
+    .signature-career-list>li{min-width:0;border-left:1px solid #ded8ee;padding:0 0 0 17px;}
+    .signature-career-list h3{margin:0 0 3px;font-size:17px;letter-spacing:-.03em;line-height:1.25;}
+    .signature-career-list p{font-size:14px;line-height:1.45;color:#383449;}
+    .signature-career-list>li>span{display:block;margin-top:4px;color:#625e7a;font-size:11px;line-height:1.4;}
+    .signature-connect-inner{max-width:1200px;margin:auto;padding:55px 28px 46px;}
+    .signature-connect h2{font-size:clamp(27px,3.2vw,40px);margin-top:11px;}
+    @media(max-width:600px){
+      .signature-career-inner{padding:18px 22px 21px;grid-template-columns:minmax(0,1fr);gap:11px;}
+      .signature-career-inner>div{display:flex;gap:9px;align-items:baseline;}
+      .signature-career h2{font-size:19px;margin:0;}
+      .signature-career-list{gap:12px;}
+      .signature-career-list>li{padding-left:9px;}
+      .signature-career-list h3{font-size:15px;}
+      .signature-career-list p{font-size:12px;}
+      .signature-career-list>li>span{font-size:10px;}
+      .signature-connect-inner{padding:38px 22px 30px;}
+    }
+    .signature-connect-inner{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.12fr);gap:28px clamp(28px,5vw,74px);align-items:start;}
+    .signature-connect-intro{min-width:0;}
+    .signature-evidence{min-width:0;}
+    .signature-evidence h3{margin:1px 0 9px;color:#514667;font-size:13px;font-weight:600;letter-spacing:-.025em;}
+    .signature-evidence .evid{max-width:none;margin-top:0;}
+    .signature-evidence .evid a{position:relative;padding:11px 27px 12px 0;}
+    .signature-evidence .evid a::after{content:"↗";position:absolute;right:2px;top:15px;color:#655480;font-size:12px;}
+    .signature-evidence .evid a:focus-visible{outline:2px solid #6449e0;outline-offset:3px;}
+    @media(max-width:760px){.signature-connect-inner{grid-template-columns:minmax(0,1fr);gap:25px;}}
+    .signature-company-focus{list-style:none;display:flex;flex-wrap:wrap;gap:5px 11px;margin:10px 0 0;padding:8px 0 0;border-top:1px solid #e8e0f1;color:#574376;}
+    .signature-company-focus li{font-size:13px;line-height:1.4;font-weight:500;white-space:nowrap;}
+    .signature-company-focus li:not(:last-child)::after{content:"·";margin-left:11px;color:#857695;}
+    @media(max-width:600px){
+      .signature-company-focus{margin-top:7px;padding-top:6px;gap:4px 7px;}
+      .signature-company-focus li{font-size:11.5px;}
+      .signature-company-focus li:not(:last-child)::after{content:none;}
+    }
+    .signature-contact{width:100%;background:#fbfbfd;border-top:1px solid rgba(20,19,28,.09);}
+    .signature-contact-inner{max-width:1200px;margin:auto;padding:33px 28px;display:flex;align-items:baseline;flex-wrap:wrap;gap:9px 26px;}
+    .signature-contact h2{margin:0;font-size:18px;font-weight:600;letter-spacing:-.035em;}
+    .signature-contact a{font-size:16px;color:#543bc5;text-decoration:underline;text-underline-offset:.22em;text-decoration-color:#b1a3df;overflow-wrap:anywhere;}
+    .signature-contact a span{margin-left:6px;font-size:.8em;}
+    .signature-contact a:hover{text-decoration-color:currentColor;}
+    .signature-contact a:focus-visible{outline:2px solid #6449e0;outline-offset:4px;}
+    .signature-next{padding-top:48px!important;}
+    @media(max-width:850px){
+      .signature-wrap{padding:31px 22px 34px;}
+      .signature-name{font-size:clamp(36px,6.8vw,53px);}
+      .signature-role{font-size:14px;}
+      .signature-identity{gap:6px 9px;}
+      .signature-rule{width:13px;}
+      .signature-statement{font-size:clamp(26px,5.7vw,38px);margin-top:20px;}
+      .signature-statement span{display:block;}
+      .signature-note{font-size:15px;margin-top:11px;}
+      .signature-next{padding-top:31px!important;}
+    }
+    @media(max-width:365px){.signature-wrap{padding-left:16px;padding-right:16px;}}
+  </style>
 </head>
 <body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><marker id="ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="rgba(248,247,251,.5)"/></marker><marker id="aha" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#a79ff0"/></marker></defs></svg>
 <div style="width:100%;">
@@ -114,7 +185,7 @@
         <span class="mono" style="font-size:10.5px; letter-spacing:0.08em; text-transform:uppercase; color:#5f5b78;">service planner</span>
       </a>
       <nav class="nav" style="display:flex; flex-wrap:wrap; align-items:center; gap:10px 26px; font-family:'JetBrains Mono','IBM Plex Sans KR',monospace; font-size:11.5px; letter-spacing:0.08em; text-transform:uppercase; color:#57536e;">
-        <a href="#about">About</a>
+        <a href="#career">Career</a>
         <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
         <a href="#contact">Contact</a>
@@ -123,82 +194,34 @@
     </div>
   </header>
 
-  <section id="top" style="position:relative; width:100%; overflow:hidden; background:linear-gradient(180deg,#f8f7fb 0%,#f3f1fb 100%);">
-    <div style="max-width:1200px; margin:0 auto; padding:78px 28px 0; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr)); gap:16px 40px; align-items:end;">
-      <div style="min-width:0; padding-bottom:72px;" class="hero-txt">
-        <div class="mono" style="display:flex; align-items:center; gap:12px; font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:#6449e0;">
-          <span style="width:28px; height:1px; background:#6449e0; display:block;"></span>
-          7년차 Service Planner · Commerce / CRM / Back Office
-        </div>
-        <h1 style="margin:22px 0 0; font-size:clamp(34px,4.6vw,48px); line-height:1.12; font-weight:600; letter-spacing:-0.045em; color:#14131c; text-wrap:pretty;">
-          사용자 화면부터<br>운영 구조까지,<br><span style="color:#6449e0;">서비스의 흐름을</span> 설계합니다.
-        </h1>
-        <p style="margin:28px 0 0; font-size:16px; line-height:1.85; color:#383449; max-width:430px; font-weight:400; text-wrap:pretty;">
-          누가 주문을 확인하고, 취소가 생기면 누가 처리할까요? 고객이 보는 화면뿐 아니라 그 뒤에서 실제로 일이 돌아가는 방식까지 설계합니다.
-        </p>
-        <div class="hero-cta"><a class="cta1" href="#projects">주요 프로젝트 보기 <span aria-hidden="true">↓</span></a><a class="cta2" href="portfolio.pdf" target="_blank" rel="noopener">포트폴리오 PDF <span class="mono" aria-hidden="true">↗</span></a></div><div class="hero-tags mono">Commerce / CRM / O2O / Back Office · Data</div>
-      </div>
-      <div style="position:relative; min-width:0; align-self:end; display:flex; justify-content:flex-end;">
-        <div class="hero-img" style="position:relative; min-width:0;">
-          <img src="images/hero.jpg" alt="화면설계서와 흐름도가 놓인 기획자의 책상" style="display:block; width:100%; height:auto; mix-blend-mode:multiply;">
-          <div style="position:absolute; inset:-1px; pointer-events:none; background:linear-gradient(to right, rgba(243,241,251,1) 0%, rgba(243,241,251,0.5) 15%, rgba(243,241,251,0) 36%);"></div>
-          <div style="position:absolute; inset:-1px; pointer-events:none; background:linear-gradient(to bottom, rgba(246,244,251,1) 0%, rgba(246,244,251,0.35) 13%, rgba(246,244,251,0) 28%);"></div>
-        </div>
-      </div>
+  <section id="top" class="signature-hero" aria-labelledby="signature-name">
+    <div class="signature-wrap">
+      <div>
+        <div class="signature-identity"><h1 class="signature-name" id="signature-name">이혜인</h1><span class="signature-rule" aria-hidden="true"></span><span class="signature-role">7년차 서비스기획자</span></div>
+        <p class="signature-statement">기획을 시작하기 전, <span>실제로 일하는 순서부터 봅니다.</span></p>
+        <p class="signature-note">서비스를 쓰는 사람이 어디서 막히는지, 운영하는 사람이 어디서 손이 많이 가는지 같이 봅니다.</p>
       </div>
     </div>
   </section>
 
-  <section id="about" style="width:100%; background:#fbfbfd; border-top:1px solid rgba(20,19,28,0.09);">
-    <div style="max-width:1200px; margin:0 auto; padding:64px 28px; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr)); gap:48px 64px;">
-      <div style="min-width:0;">
-        <div class="mono" style="font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:#625e7a;">01 — career</div>
-        <div style="margin-top:28px; display:flex; flex-direction:column;">
-          <div style="border-top:1px solid rgba(20,19,28,0.1); padding:20px 0; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr)); gap:8px 24px; align-items:start;">
-            <div style="min-width:0;">
-              <div style="font-size:17px; font-weight:600; letter-spacing:-0.02em;">가비아CNS <span class="org">서비스사업실 프로젝트기획팀</span></div>
-              <div class="mono" style="margin-top:6px; font-size:11px; color:#625e7a; letter-spacing:0.03em;">2024.09 — NOW</div>
-            </div>
-            <div style="min-width:0; font-size:15px; line-height:1.8; color:#383449; font-weight:400;">
-              서비스기획 / 매니저<br>커머스 운영 개선, CRM 고도화, O2O 픽업 주문 기획
-            </div>
-          </div>
-          <div style="border-top:1px solid rgba(20,19,28,0.1); border-bottom:1px solid rgba(20,19,28,0.1); padding:20px 0; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr)); gap:8px 24px; align-items:start;">
-            <div style="min-width:0;">
-              <div style="font-size:17px; font-weight:600; letter-spacing:-0.02em;">위드시스템 <span class="org">기획팀</span></div>
-              <div class="mono" style="margin-top:6px; font-size:11px; color:#625e7a; letter-spacing:0.03em;">2019.01 — 2024.06</div>
-            </div>
-            <div style="min-width:0; font-size:15px; line-height:1.8; color:#383449; font-weight:400;">
-              서비스기획 / 팀장<br>5인 기획팀(본인 포함) 운영 · 인력 배치 · 업무 배분 · 일정 조정 · 산출물 검토 · 팀원 교육
-            </div>
-          </div>
-        </div>
+  <section id="career" class="signature-career" aria-labelledby="career-heading">
+    <div class="signature-career-inner">
+      <div>
+        <div class="signature-index mono">01 — career</div>
+        <h2 id="career-heading">경력</h2>
       </div>
-      <div style="min-width:0;">
-        <div class="mono" style="font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:#625e7a;">02 — what i connect</div>
-        <p style="margin:28px 0 0; font-size:clamp(19px,2vw,24px); line-height:1.55; font-weight:500; letter-spacing:-0.03em; color:#14131c; text-wrap:pretty; word-break:keep-all;">화면을 그리기 전에, 그 화면에서 누구의 일이 끝나고 누구의 일이 시작되는지 봅니다.</p>
-        <div class="mono" style="margin-top:28px; display:flex; flex-wrap:wrap; align-items:center; gap:10px 12px; font-size:12px; letter-spacing:0.04em; color:#14131c;">
-          <span style="background:#ebe7fc; color:#4d3cb5; padding:9px 14px; border-radius:6px;">User</span>
-          <span style="color:#b0abc4;">→</span>
-          <span style="background:#ebe7fc; color:#4d3cb5; padding:9px 14px; border-radius:6px;">Policy</span>
-          <span style="color:#b0abc4;">→</span>
-          <span style="background:#ebe7fc; color:#4d3cb5; padding:9px 14px; border-radius:6px;">Data</span>
-          <span style="color:#b0abc4;">→</span>
-          <span style="background:#14131c; color:#f8f7fb; padding:9px 14px; border-radius:6px;">Operation</span>
-        </div><div class="evid">
-<a href="p05-o2o.html#how"><span class="mono">정책 판단</span><b>O2O · 단일 매장 주문</b><p>복수 매장 구매의 확인·환불 부담을 검토해 주문 정책을 결정했습니다.</p></a>
-<a href="p02-kmr.html#how"><span class="mono">실행 · 리딩</span><b>KMR · 단계별 오픈</b><p>업무 중요도와 기존 시스템 활용 여부에 따라 오픈 순서를 정했습니다.</p></a>
-<a href="p06-gwmall.html#case2"><span class="mono">운영 개선</span><b>강원더몰 · 마일리지 직접 조회</b><p>반복되던 추출 요청을 관리자 직접 조회로 바꾼 뒤, 같은 요청이 다시 들어오지 않았습니다.</p></a>
-</div>
-      </div>
+      <ul class="signature-career-list" role="list">
+        <li><h3>가비아CNS</h3><p>서비스기획 매니저</p><span class="mono">2024.09 — 현재</span><ul class="signature-company-focus" role="list" aria-label="주력 분야"><li>O2O 픽업</li><li>커머스 운영 개선</li><li>CRM 고도화</li></ul></li>
+        <li><h3>위드시스템</h3><p>서비스기획 팀장 · 5인 기획팀 운영</p><span class="mono">2019.01 — 2024.06</span><ul class="signature-company-focus" role="list" aria-label="주력 분야"><li>폐쇄몰 구축</li><li>대리점 CRM</li><li>업무 플랫폼</li><li>LMS</li></ul></li>
+      </ul>
     </div>
   </section>
 
   <section id="projects" style="width:100%; background:#14131c; color:#f8f7fb;">
-    <div style="max-width:1200px; margin:0 auto; padding:72px 28px;">
+    <div class="signature-next" style="max-width:1200px; margin:0 auto; padding:72px 28px;">
       <div style="display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:20px 32px;">
         <div style="min-width:0;">
-          <div class="mono" style="font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:#aaa5c6;">03 — featured projects</div>
+          <div class="mono" style="font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:#aaa5c6;">02 — featured projects</div>
           <h2 style="margin:20px 0 0; font-size:clamp(26px,3.2vw,40px); line-height:1.2; font-weight:600; letter-spacing:-0.04em; color:#f8f7fb; text-wrap:pretty;">주요 프로젝트</h2>
         </div>
       </div>
@@ -225,10 +248,37 @@
     </div>
   </section>
 
+  <section id="about" class="signature-connect" aria-labelledby="connect-heading">
+    <div class="signature-connect-inner">
+      <div class="signature-connect-intro">
+      <div class="signature-index mono">03 — problem first</div>
+      <h2 id="connect-heading">불편부터 찾기</h2>
+      <p style="margin:12px 0 0; font-size:clamp(16px,1.65vw,21px); line-height:1.55; font-weight:500; letter-spacing:-0.03em; color:#14131c; text-wrap:pretty; word-break:keep-all;">기능을 정하기 전에, 누가 어디서 불편을 겪는지부터 확인합니다.</p>
+        <div class="mono" style="margin-top:28px; display:flex; flex-wrap:wrap; align-items:center; gap:10px 12px; font-size:12px; letter-spacing:0.04em; color:#14131c;">
+          <span style="background:#ebe7fc; color:#4d3cb5; padding:9px 14px; border-radius:6px;">User</span>
+          <span style="color:#b0abc4;">→</span>
+          <span style="background:#ebe7fc; color:#4d3cb5; padding:9px 14px; border-radius:6px;">Policy</span>
+          <span style="color:#b0abc4;">→</span>
+          <span style="background:#ebe7fc; color:#4d3cb5; padding:9px 14px; border-radius:6px;">Data</span>
+          <span style="color:#b0abc4;">→</span>
+          <span style="background:#14131c; color:#f8f7fb; padding:9px 14px; border-radius:6px;">Operation</span>
+        </div>
+      </div>
+      <div class="signature-evidence">
+        <h3>프로젝트에서 내린 결정</h3>
+        <div class="evid">
+<a href="p05-o2o.html#how"><span class="mono">정책 판단</span><b>O2O · 단일 매장 주문</b><p>한 주문에 여러 매장이 섞이면 수령 확인과 환불이 복잡해집니다. 그래서 주문마다 픽업 매장을 한 곳으로 정했습니다.</p></a>
+<a href="p02-kmr.html#how"><span class="mono">실행 · 리딩</span><b>KMR · 단계별 오픈</b><p>실무자는 한 건을 처리할 때도 여러 화면을 오가야 했습니다. 업무를 프로젝트 단위로 묶고, 인증·정산부터 열었습니다.</p></a>
+<a href="p06-gwmall.html#case2"><span class="mono">운영 개선</span><b>강원더몰 · 마일리지 직접 조회</b><p>운영 담당자는 마일리지 내역이 필요할 때마다 자료를 요청해야 했습니다. 관리자 화면에서 직접 조회하고 내려받을 수 있게 바꿨습니다.</p></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="skills" style="width:100%; background:#fbfbfd;">
     <div style="max-width:1200px; margin:0 auto; padding:72px 28px 76px;">
-      <div class="mono" style="font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:#625e7a;">04 — how i work</div>
-      <h2 style="margin:20px 0 0; font-size:clamp(26px,3.2vw,38px); line-height:1.2; font-weight:600; letter-spacing:-0.04em; text-wrap:pretty;">일하는 방식</h2>
+      <div class="mono" style="font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:#625e7a;">04 — workflow</div>
+      <h2 style="margin:20px 0 0; font-size:clamp(26px,3.2vw,38px); line-height:1.2; font-weight:600; letter-spacing:-0.04em; text-wrap:pretty;">업무 프로세스</h2>
       <div style="margin-top:36px; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr)); gap:12px;">
         <div class="step"><div class="mono" style="font-size:22px; color:#6449e0; letter-spacing:-0.02em;">01</div><div style="margin-top:16px; font-size:15px; font-weight:600; letter-spacing:-0.02em;">요구사항 파악</div><div style="margin-top:8px; font-size:14.5px; line-height:1.7; color:#383449; font-weight:400;">고객과 운영자가 어디서 막히는지부터 확인합니다.</div><div style="margin-top:10px; font-size:15px; line-height:1.6; color:#4d3cb5; font-weight:500;">예 · 강원더몰에서 매달 같은 자료를 요청해야 했던 이유를 확인</div></div>
         <div class="step"><div class="mono" style="font-size:22px; color:#6449e0; letter-spacing:-0.02em;">02</div><div style="margin-top:16px; font-size:15px; font-weight:600; letter-spacing:-0.02em;">정책·우선순위 판단</div><div style="margin-top:8px; font-size:14.5px; line-height:1.7; color:#383449; font-weight:400;">누가 처리하고, 언제 넘기고, 예외가 생기면 어떻게 할지 정합니다.</div><div style="margin-top:10px; font-size:15px; line-height:1.6; color:#4d3cb5; font-weight:500;">예 · O2O 단일 매장 주문, KMR 단계별 오픈 기준</div></div>
@@ -248,17 +298,10 @@
     </div>
   </section>
 
-  <section id="contact" style="width:100%; background:#fbfbfd; border-top:1px solid rgba(20,19,28,0.09);">
-    <div style="max-width:1200px; margin:0 auto; padding:72px 28px; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr)); gap:36px 64px; align-items:end;">
-      <div style="min-width:0;">
-        <div class="mono" style="font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:#625e7a;">05 — contact</div>
-        <h2 style="margin:22px 0 0; font-size:clamp(28px,3.6vw,46px); line-height:1.18; font-weight:600; letter-spacing:-0.045em; text-wrap:pretty;">포트폴리오 <span style="color:#6449e0;">문의</span></h2>
-      </div>
-      <div style="min-width:0; display:flex; flex-direction:column; gap:20px; align-items:flex-start;">
-        <p style="font-size:14.5px; line-height:1.9; color:#383449; font-weight:400;">궁금한 점이나 제안이 있다면 이메일로 연락해 주세요.</p>
-        <a class="mail" href="mailto:gpdls6875@gmail.com">gpdls6875@gmail.com</a>
-        <a class="btn-dark" href="mailto:gpdls6875@gmail.com" style="font-size:13.5px; padding:14px 24px; border-radius:9px;">Contact Me <span class="mono">→</span></a>
-      </div>
+  <section id="contact" class="signature-contact" aria-labelledby="contact-heading">
+    <div class="signature-contact-inner">
+      <h2 id="contact-heading">연락처</h2>
+      <a href="mailto:gpdls6875@gmail.com">gpdls6875@gmail.com<span aria-hidden="true">↗</span></a>
     </div>
   </section>
 
@@ -270,7 +313,7 @@
         <div style="margin-top:20px; color:#625e7a;">© 2026 Hyein Lee</div>
       </div>
       <nav class="nav" style="display:flex; flex-wrap:wrap; gap:10px 22px; text-transform:uppercase;">
-        <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+        <a href="#career">Career</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
       </nav>
     </div>
   </footer>
